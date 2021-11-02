@@ -1,4 +1,4 @@
-`This is a template for documention for newly created APIs`
+`🔥This is a template for documentation for newly created APIs`
 
 # Table of Contents
 * [What is our Mission?](#what-is-our-mission)
