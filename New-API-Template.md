@@ -4,6 +4,7 @@
 * [What is our Mission?](#what-is-our-mission)
 * [Workshops and others](#Workshops-and-others)
 * [Microservices Repos](#microservices-repos)
+* [HLD](#HLD)
 * [Epics](#epics)
 * [Service endpoints](#service-endpoints)
 * [Splunk](#splunk)
@@ -33,6 +34,13 @@ To be defined and confirmed with the Product Manager.
 
 # Microservices Repos
 * UI Repo [here](x)
+
+# HLD
+All the links to our High-level designs, built using C4 Model.
+
+| HLD  | Where |
+| ------------- | ------------- |
+| API V1 | x |
 
 # Epics
 
